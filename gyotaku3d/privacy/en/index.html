@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!--
+  site/privacy/en/index.html — Gyotaku 3D プライバシーポリシー（英語）
+  公開するポリシーの原本。日本語版は ../index.html（内容をそろえること）。
+  公開URL：https://yumeto1011.github.io/gyotaku3d/privacy/en/
+  外部の CSS・JS・フォント・解析タグは読み込まない。
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gyotaku 3D — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.75; color: #222; background: #f6f1e7; }
+  h1 { font-size: 1.6rem; margin-bottom: .2em; }
+  h2 { font-size: 1.15rem; margin-top: 2em; border-bottom: 2px solid #c43020; padding-bottom: .2em; }
+  .date { color: #666; font-size: .9rem; }
+  .lang { text-align: right; font-size: .9rem; margin: 0 0 16px; }
+  .lang a { color: #c43020; }
+  hr { border: none; border-top: 1px solid #d8cfbf; margin: 48px 0; }
+</style>
+</head>
+<body>
+<p class="lang"><a href="../index.html" hreflang="ja" lang="ja">日本語</a> / <strong>English</strong></p>
+
+<h1>Gyotaku 3D Privacy Policy</h1>
+<p class="date">Effective date: November 1, 2026 · Updated: December 2026</p>
+
+<h2>1. Information we collect</h2>
+<p>The developer of Gyotaku 3D (“the app”) does not collect any personal information. The app has no developer servers, and no account, ads, analytics (analytics SDKs) or tracking.</p>
+<p>The only network communication the app makes is with the Apple services described in “4. Communication with Apple services” below (weather, place names and in-app purchase).</p>
+
+<h2>2. Data stored on your device</h2>
+<p>Your photos, gyotaku images, catch records (length, date, place, notes and so on) and saved fishing spots are stored only on your device. They are never sent to the developer or to any third party.</p>
+
+<h2>3. Camera, photos and location</h2>
+<ul>
+  <li><strong>Camera</strong>: used to photograph your fish and make a gyotaku print.</li>
+  <li><strong>Photo library</strong>: used when you make a print from an existing photo and when you save a finished image.</li>
+  <li><strong>Location (optional, off by default)</strong>: location is used only when you turn on “Use location” in Settings. It is off by default, and every other feature works with it off. When it is on, it is used for:
+    <ul>
+      <li>Your current location (accuracy of about 1 km): to find nearby tide stations and to save fishing spots</li>
+      <li>The location recorded in a photo (GPS): to record where you caught the fish when you make a print from a photo</li>
+    </ul>
+    When it is off, the app does not get your current location and does not read the location recorded in photos.</li>
+  <li><strong>Photo location data</strong>: when you make a print, the photo is re-saved, so the copy kept on your device contains no location or other embedded metadata. When location is on, the coordinates are saved on your device as part of the catch record, and they are not added to images you share.</li>
+</ul>
+
+<h2>4. Communication with Apple services</h2>
+<ul>
+  <li><strong>Weather (WeatherKit)</strong>: to show the weather, wind and pressure on the Tide tab, the app uses Apple’s WeatherKit. It sends Apple the coordinates of the selected tide station, rounded to two decimal places (about 1 km). The same place is requested at most once an hour. No other information, such as your name or contact details, is sent.</li>
+  <li><strong>Place names (CLGeocoder)</strong>: when location is on, the app uses Apple’s CLGeocoder to look up the city or town name from the coordinates recorded in a photo. The coordinates are sent to Apple for this. It is not used when location is off.</li>
+</ul>
+<p>Information sent to Apple is handled under Apple’s privacy policy. The developer never receives it.</p>
+
+<h2>5. In-app purchase</h2>
+<p>The Pro purchase is processed by Apple through the App Store. Payment information is handled by Apple and is never received by the developer.</p>
+
+<h2>6. Backup and sharing</h2>
+<p>Backup files and exported images, videos, PDFs and 3D files leave your device only when you choose where to share them (such as iCloud Drive, email or social media). The service you share to handles them under its own policy. Catch coordinates and saved fishing spots are included in backups only when location is on.</p>
+
+<h2>7. Children’s privacy</h2>
+<p>Because the developer collects no personal information from anyone, it collects none from children under 13.</p>
+
+<h2>8. Changes</h2>
+<p>If this policy changes, the update will be posted on this page.</p>
+
+<h2>9. Contact</h2>
+<p>Please contact us in English or Japanese at: <a href="mailto:playgroundforsolider@gmail.com">playgroundforsolider@gmail.com</a></p>
+</body>
+</html>

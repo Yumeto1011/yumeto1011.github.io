@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!--
+  site/privacy/index.html — Gyotaku 3D プライバシーポリシー（日本語）
+  公開するポリシーの原本。英語版は en/index.html（内容をそろえること）。
+  公開URL：https://yumeto1011.github.io/gyotaku3d/privacy/（site/ をワーカーが GitHub Pages で公開する。結果は docs/pages.json）
+  外部の CSS・JS・フォント・解析タグは読み込まない。
+-->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gyotaku 3D — プライバシーポリシー</title>
+<style>
+  body { font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.75; color: #222; background: #f6f1e7; }
+  h1 { font-size: 1.6rem; margin-bottom: .2em; }
+  h2 { font-size: 1.15rem; margin-top: 2em; border-bottom: 2px solid #c43020; padding-bottom: .2em; }
+  .date { color: #666; font-size: .9rem; }
+  .lang { text-align: right; font-size: .9rem; margin: 0 0 16px; }
+  .lang a { color: #c43020; }
+  hr { border: none; border-top: 1px solid #d8cfbf; margin: 48px 0; }
+</style>
+</head>
+<body>
+<p class="lang"><strong>日本語</strong> ／ <a href="en/index.html" hreflang="en" lang="en">English</a></p>
+
+<h1>Gyotaku 3D プライバシーポリシー</h1>
+<p class="date">制定日：2026年11月1日／改定日：2026年12月</p>
+
+<h2>1. 収集する情報</h2>
+<p>Gyotaku 3D（以下「本アプリ」）の開発者は、利用者の個人情報を収集しません。本アプリには開発者のサーバーがなく、アカウント登録・広告・アクセス解析（解析SDK）・トラッキングはありません。</p>
+<p>本アプリが端末の外と通信するのは、次の「4. Apple のサービスとの通信」に書いた Apple のサービス（天気・地名・アプリ内課金）だけです。</p>
+
+<h2>2. 端末内に保存する情報</h2>
+<p>撮影した写真、魚拓の画像、全長・日付・場所・メモなどの釣果記録、登録した釣り場は、すべて利用者の端末内にだけ保存されます。開発者や第三者に送信されることはありません。</p>
+
+<h2>3. カメラ・写真・位置情報</h2>
+<ul>
+  <li><strong>カメラ</strong>：魚を撮影して魚拓を作るために使います。</li>
+  <li><strong>写真ライブラリ</strong>：過去の写真から魚拓を作るとき、および完成した画像を保存するときに使います。</li>
+  <li><strong>位置情報（任意・既定はオフ）</strong>：位置情報は、設定の「位置情報を使う」をオンにしたときだけ使います。初期設定はオフで、オフのままでも位置情報以外の機能はすべて使えます。オンにすると、次の目的に使います。
+    <ul>
+      <li>現在地（精度は約1km）：近くの潮の地点を探すとき、釣り場を登録するとき</li>
+      <li>写真に記録された撮影場所（GPS）：写真から魚拓を作るとき、釣果の場所として記録するため</li>
+    </ul>
+    オフのときは、現在地を取得せず、写真に記録された撮影場所も読みません。</li>
+  <li><strong>写真の撮影場所の扱い</strong>：魚拓を作るときは写真を保存し直すため、端末内に保存する写真には撮影場所などの情報は残りません。位置情報がオンのとき、撮影場所の座標は釣果の記録として端末内に保存し、共有する画像には含めません。</li>
+</ul>
+
+<h2>4. Apple のサービスとの通信</h2>
+<ul>
+  <li><strong>天気（WeatherKit）</strong>：潮タブで天気・風・気圧を表示するために、Apple の WeatherKit を使います。このとき、選んだ潮の地点の座標を小数点以下2桁（約1km）に丸めて Apple に送ります。同じ地点への送信は1時間に1回までです。利用者の名前や連絡先など、ほかの情報は送りません。</li>
+  <li><strong>地名（CLGeocoder）</strong>：位置情報がオンのとき、写真の撮影場所の座標から市区町村名を求めるために、Apple の CLGeocoder を使います。このとき座標が Apple に送られます。位置情報がオフのときは使いません。</li>
+</ul>
+<p>Apple に送られた情報は、Apple のプライバシーポリシーに従って取り扱われます。開発者がこれらの情報を受け取ることはありません。</p>
+
+<h2>5. アプリ内課金</h2>
+<p>Pro機能の購入は Apple の App Store を通じて行われます。支払い情報は Apple が管理し、本アプリの開発者が受け取ることはありません。</p>
+
+<h2>6. バックアップと共有</h2>
+<p>バックアップファイルや書き出した画像・動画・PDF・3Dデータは、利用者が共有先（iCloud Drive、メール、SNS など）を選んだ場合にだけ端末の外に出ます。共有先での取り扱いは、各サービスのポリシーに従います。釣果の座標と登録した釣り場は、位置情報がオンのときだけバックアップに含めます。</p>
+
+<h2>7. お子様のプライバシー</h2>
+<p>本アプリの開発者はどなたの個人情報も収集しないため、13歳未満のお子様の情報も収集しません。</p>
+
+<h2>8. 改定</h2>
+<p>本ポリシーを改定する場合は、このページで告知します。</p>
+
+<h2>9. お問い合わせ</h2>
+<p>お問い合わせは日本語または英語で、次のアドレスまでお願いします：<br><a href="mailto:playgroundforsolider@gmail.com">playgroundforsolider@gmail.com</a></p>
+</body>
+</html>
