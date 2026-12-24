@@ -1,0 +1,38 @@
+/* いえの期限帳 公開ページ用（外部のフォント・スクリプトは使わない） */
+:root {
+  color-scheme: light dark;
+  --text: #1c1c1e;
+  --sub: #555;
+  --bg: #fff;
+  --line: #ddd;
+  --accent: #2e7d5b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f2f2f7;
+    --sub: #aaa;
+    --bg: #1c1c1e;
+    --line: #3a3a3c;
+    --accent: #6fcf9f;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 24px 16px 48px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  line-height: 1.8;
+  -webkit-text-size-adjust: 100%;
+}
+main { max-width: 720px; margin: 0 auto; }
+h1 { font-size: 1.5rem; line-height: 1.4; margin: 0 0 4px; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h3 { font-size: 1rem; margin: 20px 0 4px; }
+p, ul { margin: 8px 0; }
+ul { padding-left: 1.4em; }
+a { color: var(--accent); }
+.sub { color: var(--sub); font-size: 0.9rem; margin: 0; }
+.lang { font-size: 0.9rem; margin: 0 0 16px; }
+footer { max-width: 720px; margin: 40px auto 0; color: var(--sub); font-size: 0.85rem; }
