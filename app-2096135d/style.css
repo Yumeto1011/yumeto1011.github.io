@@ -1,0 +1,71 @@
+:root {
+  --ink: #2b2420;
+  --paper: #f8f3ea;
+  --accent: #a8322d;
+  --muted: #6b625a;
+  --line: #e2d8c8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+  line-height: 1.8;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+header.site {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.seal {
+  width: 44px;
+  height: 44px;
+  border: 3px solid var(--accent);
+  border-radius: 50%;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+h1 { font-size: 1.6rem; margin: 0.2em 0 0.4em; }
+h2 {
+  font-size: 1.15rem;
+  margin: 2em 0 0.6em;
+  padding-bottom: 0.2em;
+  border-bottom: 1px solid var(--line);
+}
+
+p, li { font-size: 1rem; }
+ul { padding-left: 1.4em; }
+
+a { color: var(--accent); }
+
+.lang { font-size: 0.9rem; margin: 0 0 1.5em; }
+.updated, footer { color: var(--muted); font-size: 0.9rem; }
+
+footer {
+  margin-top: 3em;
+  padding-top: 1em;
+  border-top: 1px solid var(--line);
+}
+
+dl { margin: 0; }
+dt { font-weight: 700; margin-top: 1.2em; }
+dd { margin: 0.2em 0 0; }
